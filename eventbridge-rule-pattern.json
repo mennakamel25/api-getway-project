@@ -1,0 +1,4 @@
+{
+  "source": ["myapp.userservice"],
+  "detail-type": ["UserCreated"]
+}
